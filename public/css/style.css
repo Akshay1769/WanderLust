@@ -1,0 +1,128 @@
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+
+.navbar{
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass{
+    color: rgb(237, 28, 28);
+    font-size: 2rem;
+}
+
+.nav-link{
+
+    color: #222222 !important;
+}
+
+.f-info-link a{
+   text-decoration: none;
+    color: #222222;
+}
+
+.f-info-link a:hover{
+    color: rgb(47, 36, 36);
+    text-decoration: underline;
+}
+
+.f-info-link , .f-info-brand{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.f-info-socials{
+    font-size: 1.3rem;
+    width: 100%;
+    margin-right: auto;
+}
+
+.f-info {
+    text-align: center; 
+    height: 8rem;
+    background-color: thistle;
+    display: flex;
+    justify-content: center;
+    align-items: space-evenly;
+    flex-wrap: wrap;
+}
+
+.card-body{
+    margin: right 15px;;
+}
+
+/*cards*/
+.card{
+    border: none  !important ;
+    margin-bottom: 2rem;
+    
+}
+
+.card:hover{
+    transform: scale(1);
+    transition: all 0.3s step-end;
+    border: 5px dashed rgb(199, 203, 156)!important;
+    border-radius: 15px;
+    transition: 1s;
+    box-shadow: 10px 10px 20px rgb(0, 0, 0);
+    background-color: rgb(205, 205, 205);
+    color: rgb(25, 21, 21);
+    
+}
+
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important ; 
+    object-fit: cover !important; 
+
+}
+
+.card-body{
+   padding: 0 !important;
+}
+ 
+.card-text{
+    font-weight: 400;   
+}
+
+.listing-link{
+    text-decoration: none;
+    color: inherit;          
+}
+
+.add-btn{
+     background-color: rgb(237, 28, 28) !important;
+     border:none !important;
+}
+
+/* show page */
+.show-img{
+    height: 30vh;
+}
+.show-card:hover{
+   border: none !important;
+    transform: none !important;
+    transition:none !important;
+    border-radius: none !important;
+    transition:none !important;
+    box-shadow: none !important;
+    background-color: white!important;
+    color: none !important;
+}
+
+.btns{
+    display: flex;
+    gap: 0.4rem;
+     
+}
